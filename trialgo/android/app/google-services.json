@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "53116800606",
+    "project_id": "trialgo-7cef0",
+    "storage_bucket": "trialgo-7cef0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:53116800606:android:cbcd407499a69dff022ecf",
+        "android_client_info": {
+          "package_name": "com.example.trialgo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIqEGvpyzgbwSoniF2TZBrTZ-Xn0r9Wg4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
